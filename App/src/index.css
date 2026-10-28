@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+:root{
+    --navbar-color: rgb(128, 128, 128);
+}
