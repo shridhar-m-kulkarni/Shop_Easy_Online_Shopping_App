@@ -1,5 +1,6 @@
 var express = require('express');
 var router = express.Router();
+
 var userModel = require("../databases/userDb");
 const { hashSync, compareSync } = require('bcrypt');
 const jwt = require("jsonwebtoken")

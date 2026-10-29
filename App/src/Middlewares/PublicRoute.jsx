@@ -10,7 +10,7 @@ const PublicRoute = () => {
     const checkAuth = async () => {
       try {
         await axios.get(
-          "http://localhost:3000/users/verify-token",
+          `${import.meta.env.VITE_USER_BASE_URL}/verify-token`,
           { withCredentials: true }
         );
 

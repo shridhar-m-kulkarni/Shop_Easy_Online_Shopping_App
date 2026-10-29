@@ -1,3 +1,4 @@
+
 import { Navigate, Outlet } from "react-router-dom";
 import { useEffect, useState } from "react";
 import axios from "axios";
@@ -8,9 +9,10 @@ const ProtectedRoute = () => {
   useEffect(() => {
     const verifyUser = async () => {
       try {
-        await axios.get("http://localhost:3000/users/verify-token", {
-          withCredentials: true,
-        });
+        await axios.get(
+          `${import.meta.env.VITE_USER_BASE_URL}/verify-token`,
+          { withCredentials: true }
+        );
 
         setIsAuthenticated(true);
       } catch (error) {
@@ -25,7 +27,9 @@ const ProtectedRoute = () => {
     return <p>Checking authentication...</p>;
   }
 
-  return isAuthenticated ? <Outlet /> : <Navigate to="/login" replace />;
+  return isAuthenticated
+    ? <Outlet />
+    : <Navigate to="/logIn" replace />;
 };
 
 export default ProtectedRoute;

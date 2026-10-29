@@ -3,3 +3,12 @@
 :root{
     --navbar-color: rgb(128, 128, 128);
 }
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}

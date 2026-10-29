@@ -5,6 +5,10 @@ import { FaEyeSlash } from "react-icons/fa6";
 import { useRef, useState } from "react";
 import axios from "axios";
 import { useNavigate } from "react-router";
+
+
+
+
 const Login = () => {
   const [username, setUserName] = useState("");
   const [password, setPassword] = useState("");
@@ -35,7 +39,7 @@ const Login = () => {
 const sendData = async () => {
   try {
     const datasend = await axios.post(
-      "http://localhost:3000/users/user-login",
+      `${import.meta.env.VITE_USER_BASE_URL}/user-login`,
       {
         email: username,
         password,
@@ -48,7 +52,6 @@ const sendData = async () => {
    navigate("/mainpage")
 
   } catch (error) {
-    console.log(error);
     console.log(error.response?.data);
   }
 };

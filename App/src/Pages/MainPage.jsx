@@ -1,11 +1,13 @@
 import React from 'react'
+import PublicNavbar from '../components/PublicNavbar'
 
 const MainPage = () => {
   return (
-    <div>
-        <h1>Wel Come to Main page</h1>
-      
-    </div>
+  <>
+  <PublicNavbar />
+  
+  
+  </>
   )
 }
 
