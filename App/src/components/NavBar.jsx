@@ -47,9 +47,9 @@ const NavBar = () => {
         {/* Desktop Links */}
         <ul className="hidden items-center gap-5 text-base font-semibold lg:flex xl:gap-7 xl:text-lg">
           <li>
-            <Link to="/" className={navLinkClass}>
+            <a href="/#top" className={navLinkClass}>
               Home
-            </Link>
+            </a>
           </li>
 
           <li>

@@ -127,7 +127,7 @@ const PublicNavbar = () => {
             <button
               type="button"
               aria-label="Notifications"
-              className="transition-colors hover:text-amber-400"
+              className="transition-colors hover:text-amber-400 cursor-pointer"
             >
               <IoNotifications />
               <span className="absolute -right-2 -top-2 flex h-4 min-w-4 items-center justify-center rounded-full bg-amber-500 px-1 text-[10px] font-semibold text-black">
@@ -140,7 +140,7 @@ const PublicNavbar = () => {
             <button
               type="button"
               aria-label="Shopping cart"
-              className="transition-colors hover:text-amber-400"
+              className="transition-colors hover:text-amber-400 cursor-pointer"
             >
               <FaShoppingCart />
               <span className="absolute -right-2 -top-2 flex h-4 min-w-4 items-center justify-center rounded-full bg-amber-500 px-1 text-[10px] font-semibold text-black">
@@ -153,7 +153,7 @@ const PublicNavbar = () => {
             <button
               type="button"
               aria-label="Open menu"
-              className="transition-colors hover:text-amber-400"
+              className="transition-colors hover:text-amber-400 cursor-pointer"
             >
               <ImMenu />
             </button>

@@ -1,9 +1,11 @@
 
 const BannerImg = () => {
   return (
-    <section className="w-full overflow-hidden">
+    <section 
+    id="top"
+    className="w-full overflow-hidden">
       <img
-        src="/BannerImg.png"
+        src="/HomeBannerImg.png"
         alt="ShopEasy shopping banner"
         className="block h-auto max-h-[550px] w-full object-cover"
       />
