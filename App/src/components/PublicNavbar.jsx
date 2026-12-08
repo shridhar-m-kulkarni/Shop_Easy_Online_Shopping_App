@@ -58,6 +58,9 @@ const PublicNavbar = () => {
       li.addEventListener("click", () => {
         lidivRef.current.style.border = "none";
         list.current.innerHTML = "";
+        searchRef.current.value = li.textContent;
+        
+        
       });
 
       list.current.appendChild(li);
@@ -105,7 +108,7 @@ const PublicNavbar = () => {
         >
           <input
             type="search"
-            placeholder="Search products..."
+            placeholder="Search Products..."
             aria-label="Search products"
             className="h-9 min-w-0 flex-1 rounded-l-md bg-amber-50 px-2 text-sm outline-none sm:h-10 sm:px-3 sm:text-base"
             ref={searchRef}
