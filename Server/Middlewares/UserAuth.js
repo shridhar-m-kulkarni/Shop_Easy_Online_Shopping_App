@@ -3,6 +3,9 @@ const jwt = require("jsonwebtoken");
 
 const verifyToken = (req, res, next) => {
   try {
+    console.log("Cookie header:", req.headers.cookie);
+console.log("Parsed cookies:", req.cookies);
+console.log("JWT secret exists:", !!process.env.USER_TOKEN_KEY);
     const token = req.cookies?.token;
 
     if (!token) {
