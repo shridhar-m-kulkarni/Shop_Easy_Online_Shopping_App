@@ -15,6 +15,9 @@ const Login = () => {
   const [showPassword, setShowPassword] = useState(false);
   const navigate = useNavigate();
 
+console.log("API URL:", import.meta.env.VITE_USER_BASE_URL);
+
+
   const AlertRef = useRef(null);
 
   // const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
