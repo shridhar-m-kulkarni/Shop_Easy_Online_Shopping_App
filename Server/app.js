@@ -32,6 +32,23 @@ app.use(cors({
 }));
 
 
+
+app.use(async (req, res, next) => {
+  try {
+    await connectDB();
+    next();
+  } catch (error) {
+    console.error("Database connection failed:", error);
+
+    res.status(503).json({
+      message: "Database unavailable"
+    });
+  }
+});
+
+
+
+
 app.use('/', indexRouter);
 app.use('/users', usersRouter);
 app.use('/products', productsRouter);
