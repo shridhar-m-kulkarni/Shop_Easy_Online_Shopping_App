@@ -99,7 +99,7 @@ return res.status(200).json({
 router.get("/verify-token", verifyToken, (req, res) => {
   res.status(200).json({
     authenticated: true,
-    username: req.username
+    user: req.user
   });
 });
 
