@@ -76,8 +76,8 @@ router.post("/user-login", async (req, res) => {
 
     res.cookie("token", token, {
   httpOnly: true,
-  secure: false, // Local HTTP development only
-  sameSite: "lax",
+  secure: true, // Local HTTP development only
+  sameSite: "none",
   maxAge: 60 * 60 * 1000
 });
 
