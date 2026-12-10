@@ -45,54 +45,6 @@ router.post("/saveuserdata", async (req, res) => {
 });
 
 
-// router.post("/user-login", async (req, res) => {
-//   const { email, password } = req.body;
-
-//   try {
-//     const existinguser = await userModel.findOne({ email: email });
-
-//     if (!existinguser) {
-//       return res.status(404).send("User does not exist!");
-//     }
-
-//     const comparePass = compareSync(password, existinguser.password);
-
-//     if (!comparePass) {
-//       return res.status(401).send("Invalid password");
-//     }
-
-//     const token = jwt.sign(
-//       {
-//         username: existinguser.username,
-//         email: existinguser.email
-//       },
-//       process.env.USER_TOKEN_KEY,
-//       {
-//         expiresIn: "1h"
-//       }
-//     );
-
-
-
-//  res.cookie("token", token, {
-//     httpOnly: true,
-//     secure: true,
-//     sameSite: "none",
-//     maxAge: 60 * 60 * 1000,
-//     path: "/"
-// });
-
-// return res.status(200).json({
-//   message: "Login Success!"
-// });
-
-//   } catch (error) {
-//     console.error(error);
-//     return res.status(500).send("Internal server error");
-//   }
-// });
-
-
 router.post("/user-login", async (req, res) => {
   const { email, password } = req.body;
 
@@ -123,7 +75,7 @@ router.post("/user-login", async (req, res) => {
     return res.cookie("token", token, {
       httpOnly: true,
       secure: true,
-      sameSite: "lax",
+      sameSite: "none",
       maxAge: 60 * 60 * 1000,
       path: "/"
     }).status(200).json({

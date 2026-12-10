@@ -27,12 +27,12 @@ app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
 
-// app.use(cors({
-//   origin:"https://shop-easy-online-shopping-app-dtod.vercel.app",
-//   credentials:true,
-//   methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-//     allowedHeaders: ["Content-Type", "Authorization"]
-// }));
+app.use(cors({
+  origin:"https://shop-easy-online-shopping-app-dtod.vercel.app",
+  credentials:true,
+  methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"]
+}));
 
 
 
