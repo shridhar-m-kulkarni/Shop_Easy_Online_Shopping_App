@@ -162,7 +162,6 @@ const logout = async () => {
             </button>
           </li>
 
-        <button onClick={logout}>logout</button>
 
 
           <li className="relative">
@@ -177,6 +176,7 @@ const logout = async () => {
               </span>
             </button>
           </li>
+        <button type="button" onClick={logout}>logout</button>
 
           <li>
             <button
