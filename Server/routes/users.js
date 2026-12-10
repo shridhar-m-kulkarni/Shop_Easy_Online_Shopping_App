@@ -99,6 +99,12 @@ router.get("/verify-token", verifyToken, (req, res) => {
 });
 
 
+router.get("/logout",(req,res)=>{
+  res.clearCookie("token").send({message: "user logged out successfully"})
+
+})
+
+
 
 
 module.exports = router;

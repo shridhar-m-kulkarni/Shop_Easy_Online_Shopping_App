@@ -89,6 +89,29 @@ const PublicNavbar = () => {
     return () => clearTimeout(timerRef.current);
   }, []);
 
+
+const logout = async () => {
+  try {
+    const response = await axios.get(
+      `${import.meta.env.VITE_PRODUCT_BASE_URL}/logout`,
+      {
+        withCredentials: true,
+      }
+    );
+
+    if (response.status === 200) {
+      console.log("Logged out successfully");
+
+      // Redirect to login page
+      window.location.href = "/users/user-login";
+    }
+
+  } catch (error) {
+    console.error("Logout failed:", error.response?.data || error.message);
+  }
+};
+
+
   return (
     <>
       <nav className="fixed top-0 left-0 z-50 flex w-full min-h-16 flex-wrap items-center justify-between gap-x-3 gap-y-2 bg-[var(--navbar-color)] px-3 py-2 sm:min-h-20 sm:px-5 md:flex-nowrap md:gap-5 md:px-8">
@@ -138,6 +161,9 @@ const PublicNavbar = () => {
               </span>
             </button>
           </li>
+
+        <button onClick={logout}>logout</button>
+
 
           <li className="relative">
             <button
