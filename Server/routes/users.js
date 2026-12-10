@@ -99,18 +99,7 @@ router.get("/verify-token", verifyToken, (req, res) => {
 });
 
 
-router.get("/logout", (req, res) => {
-  res.clearCookie("token", {
-    httpOnly: true,
-    secure: true,
-    sameSite: "none",
-    path: "/",
-  });
 
-  return res.status(200).json({
-    message: "User logged out successfully",
-  });
-});
 
 
 

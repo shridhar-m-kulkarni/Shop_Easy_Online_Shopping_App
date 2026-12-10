@@ -90,26 +90,6 @@ const PublicNavbar = () => {
   }, []);
 
 
-const logout = async () => {
-  try {
-    const response = await axios.get(
-      `${import.meta.env.VITE_PRODUCT_BASE_URL}/logout`,
-      {
-        withCredentials: true,
-      }
-    );
-
-    if (response.status === 200) {
-      console.log("Logged out successfully");
-
-      // Redirect to login page
-      window.location.href = "/users/user-login";
-    }
-
-  } catch (error) {
-    console.error("Logout failed:", error.response?.data || error.message);
-  }
-};
 
 
   return (
@@ -176,7 +156,7 @@ const logout = async () => {
               </span>
             </button>
           </li>
-        <button type="button" onClick={logout}>logout</button>
+        
 
           <li>
             <button
