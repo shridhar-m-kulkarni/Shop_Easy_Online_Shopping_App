@@ -1,9 +1,0 @@
-
-{
-  "rewrites": [
-    {
-      "source": "/api/:path*",
-      "destination": "https://shop-easy-online-shopping-app.vercel.app/:path*"
-    }
-  ]
-}
